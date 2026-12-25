@@ -4,7 +4,8 @@ For Everybody's Tennis Recomp 0.8.1 or newer and PPSSPP. Installation: see the R
 
 ## What's new since 1.0
 
-- **Shiranui:** the cloth behind the court no longer has blue spots
+- **Shiranui:** the stone walls are redrawn with clear joints and without white edges; the cloth behind the court no longer has
+  blue spots
 - **Dubno:** the metal floor beside the court is redrawn and sharper
 - **University grass court:** the dark windows in the background are no longer pixelated
 - **Jun (Recomp only):** her pictures on the loyalty screen stay inside the heart. They belong to Recomp 0.9 with Jun set up
@@ -22,7 +23,8 @@ Für Everybody's Tennis Recomp ab 0.8.1 und PPSSPP. Installation: siehe README.
 
 ## Neu seit 1.0
 
-- **Shiranui:** Das Tuch hinter dem Platz hat keine blauen Flecken mehr
+- **Shiranui:** Die Steinmauern sind neu gezeichnet, mit klaren Fugen und ohne weiße Ränder; das Tuch hinter dem Platz hat
+  keine blauen Flecken mehr
 - **Dubno:** Der Metallboden neben dem Platz ist neu gezeichnet und schärfer
 - **Rasenplatz der Uni:** Die dunklen Fenster im Hintergrund sind nicht mehr pixelig
 - **Jun (nur Recomp):** Ihre Bilder auf dem Loyalitätsbildschirm bleiben im Herz. Sie gehören zum Recomp 0.9, in dem Jun
